@@ -64,7 +64,7 @@ How the status is chosen:
 - **Coming <date>**: premiere is in the future.
 - **Streaming now**: no premiere date, but it has a `chartRank`, so it must be out.
 - **NEW** ribbon: premiered in the last 14 days.
-- A "Next ep (est.)" hint shows only for weekly shows whose episode count or finale is known. It assumes one episode a week from the premiere.
+- A "Next ep (est.)" hint shows only for a plain weekly schedule: `pattern` is `"weekly"`, the finale is known and falls exactly on the weekly beat from the premiere, and (if `episodes` is known) one episode a week. Shows that open with several episodes or switch weekday (e.g. Harry Potter) get no guess.
 
 ### Posters (optional, movies and shows)
 
